@@ -1,6 +1,6 @@
 # Welcome to the Machine Learning project for Sports Video Analysis!
 
-This open source machine learning project aims to analyse home made sports videos. 
+This open source machine learning project aims to analyse (home made) sports videos. 
 
 For starters we'll focus on Basketball games but the algorithms and models used should be applicable to any sport which has players and a court. 
 
