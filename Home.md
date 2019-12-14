@@ -38,7 +38,7 @@ Object detection locates the presence of an object in an image and draws a bound
 
 Common Object Detection model architectures are :
 
-* R-CNN
+* R-Convolutional Neural Networks or R-CNN
 * Fast R-CNN
 * Faster R-CNN
 * Mask R-CNN
@@ -51,7 +51,9 @@ You can find a working example with [Yolo](https://pjreddie.com/darknet/yolo/) a
 
 ![persons](https://user-images.githubusercontent.com/179457/70849159-02806100-1e7b-11ea-8c16-e68f8865e9ea.jpg)
 
-Another approach is using Mask R-CNN using Convolutional Neural Networks like TensorFlow.  More details on the different model architectures can be in [A 2019 Guide to Object Detection](https://heartbeat.fritz.ai/a-2019-guide-to-object-detection-9509987954c3).
+Another approach is using Convolutional Neural Networks like TensorFlow.  More details on the different model architectures can be in [A 2019 Guide to Object Detection](https://heartbeat.fritz.ai/a-2019-guide-to-object-detection-9509987954c3).
+
+Note to self: Research the Mask R-CNN approach.
 
 ## Player Detection and Color Classification
 
