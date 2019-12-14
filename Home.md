@@ -141,7 +141,7 @@ The machine learning models can get integrated using an architecture explained b
 
 <img width="768" alt="GoogleArchitecture" src="https://user-images.githubusercontent.com/179457/70849711-87bb4400-1e82-11ea-8c75-a94f2fee1446.png">
 
-As you can see the architecture is based on Google Cloudbut I'm convinced this can also be accomplished using Amazon, IBM or even Microsoft cloud services.
+As you can see the architecture is based on Google Cloud but I'm convinced this architecture can most likely also be accomplished using Amazon, IBM or even Microsoft cloud services.
 
 ## Data crunching
 
