@@ -53,6 +53,8 @@ problem, because frontal views of faces or numbers are very rare from a single c
 
 ## Court Mapping via Homography
 
+> By having the dimensions of the court, we are able to find a 3x3 homography matrix that is computed using an affine transform. Each player’s position is then multiplied by the homography matrix that projects them into the model court.
+
 <img width="1135" alt="Mapping" src="https://user-images.githubusercontent.com/179457/70849554-488bf380-1e80-11ea-96ce-acbbd0dd2e50.png">
 
 ## Training Data
