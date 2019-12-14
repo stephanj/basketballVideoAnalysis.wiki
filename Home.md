@@ -50,7 +50,6 @@ players. Recognising jersey numbers is possible, but still very challenging. We 
 detect candidate regions of numbers, and run an OCR to recognise them. However, we got very poor results because image thresholding cannot reliably detect numbers, and the off-the-shelf OCR is unable to recognise numbers on deformed jerseys. Frequent pose and orientation changes of players further complicate the
 problem, because frontal views of faces or numbers are very rare from a single camera view. We adopt a different approach, ignoring face and number recognition, and instead focusing on identification of players as entities. We extract several visual features from the entire body of players. These features can be faces, numbers on the jersey, skin or hair colors. By combining all these weak features together into a novel Conditional Random Field (CRF), the system is able to automatically identify sports players, even in video frames taken from a single pan-tilt-zoom camera. [4]
 
-
 ## Court Mapping via Homography
 
 <img width="1135" alt="Mapping" src="https://user-images.githubusercontent.com/179457/70849554-488bf380-1e80-11ea-96ce-acbbd0dd2e50.png">
@@ -90,7 +89,9 @@ A Python example on how to use the OpenCV Homography algorithm can be seen below
     
         cv2.waitKey(0)
 
-## Version 2 models
+## More Advanced Machine Learning Models
+
+In a future version of the project we could also consider adding Start of Game (SoC), Track Ball and Goal machine learning models. 
 
 ### Start of Game (SoG) 
 
