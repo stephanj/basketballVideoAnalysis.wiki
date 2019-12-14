@@ -10,7 +10,16 @@ We'll use Python as the main language but eventually a Java version with [DeepLe
 
 # Machine Learning Models
 
+Based on [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) the following machine learning models need to be created.
+
 ![Models](https://user-images.githubusercontent.com/179457/70849132-c947f100-1e7a-11ea-944c-f4c8e324519c.png)
+
+1) Court Detection - find lines of the court;
+2) Individual Detection - detect individuals standing on the court;
+3) Color Classification - Separate these individuals into two teams;
+4) Player Tracking - Keep positions information frame by frame;
+5) Mapping - translate onto a court
+
 
 ## Court Detection 
 
@@ -30,11 +39,11 @@ The above image was accomplished with the following tools and Python app.
 
 # Sporting references
 
-* [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf)
-* [Court Reconstruction for Camera Calibration in Broadcast Basketball Videos](https://people.cs.nctu.edu.tw/~yushuen/data/BasketballVideo15.pdf)
-* [Video Analytics for Football games by Sven Degroote at Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0)
+* [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) [1]
+* [Court Reconstruction for Camera Calibration in Broadcast Basketball Videos](https://people.cs.nctu.edu.tw/~yushuen/data/BasketballVideo15.pdf) [2]
+* [Video Analytics for Football games by Sven Degroote at Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0) [3]
 
 # Homography References
-* [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/)
-* [Mapping Camera Coordinates to a 2D Floor Plan](https://zbigatron.com/mapping-camera-coordinates-to-a-2d-floor-plan/)
+* [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [4]
+* [Mapping Camera Coordinates to a 2D Floor Plan](https://zbigatron.com/mapping-camera-coordinates-to-a-2d-floor-plan/) [5]
 
