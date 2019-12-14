@@ -69,7 +69,7 @@ See also this scientific paper on [A Two-point Method for PTZ Camera Calibration
 
 ![A Two-point Method for PTZ Camera Calibration in Sports](https://user-images.githubusercontent.com/179457/70851334-1edcc780-1e94-11ea-8ede-1ec30cb5d861.jpg)
 
-A Python example on how to use the OpenCV Homography algorithm can be seen below.  This is based on the [online article](https://www.learnopencv.com/homography-examples-using-opencv-python-c/) by Satya Mallick.
+A Python example on how to use the OpenCV Homography algorithm can be seen below.  This is based an [article by Satya Mallick](https://www.learnopencv.com/homography-examples-using-opencv-python-c/).
 
     #!/usr/bin/env python
     
