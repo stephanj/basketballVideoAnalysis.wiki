@@ -90,6 +90,25 @@ A Python example on how to use the OpenCV Homography algorithm can be seen below
     
         cv2.waitKey(0)
 
+## Version 2 models
+
+### Start of Game (SoG) 
+
+If we want to solution to automatically analyse a video we could also considering adding a Start of Game (SoC) model.  This identifies the players at a certain position on the court which will flag the beginning of a game or quarter when doing basketball analysis. 
+
+### Track Ball
+
+Tracking the ball will be a requirement when we want to achieve scoring analytics.  Some very interesting research studies have been published on this subject : [A deep learning ball tracking system in soccer videos](https://www.sciencedirect.com/science/article/pii/S123034021830146X) [5]
+
+
+### Goal 
+
+Eventually we also want to have a model which can track when a player makes a goal (in basketball this can be a free throw which is one point, two or three points).   As confirmed by the ML6 presentation, different Goal modals will need to be combined.  For example audio peaks could be an indication that a goal was made, of course ball tracking towards to hoop and "entering" the "ring" are all events which could identify a goal. 
+
+Another idea (when possible) is to do OCR of the score board and see when the score increases as a confirmation of a goal.  Of course the majority of the home made videos do not include the score board.
+
+Further research is required and suggestions are always welcome.
+
 
 ## Training Data
 
@@ -97,6 +116,13 @@ Over the past 5 years I've recorded my son's basketball games and these are avai
 
 <img width="1310" alt="YouTubeData" src="https://user-images.githubusercontent.com/179457/70849594-e8498180-1e80-11ea-9450-b59bfcc9fc9b.png">
 
+# Architecture
+
+Once all the models are in working these can be integrated using an architecture explained by [ML6](https://ml6.eu/) at [Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0) [3].
+
+<img width="768" alt="GoogleArchitecture" src="https://user-images.githubusercontent.com/179457/70849711-87bb4400-1e82-11ea-8c75-a94f2fee1446.png">
+
+The architecture is based on Google Cloud solution but I'm convinced this can also be accomplished using Amazon, IBM or even the Microsoft cloud services.
 
 # ML Sporting references
 
@@ -105,8 +131,9 @@ Over the past 5 years I've recorded my son's basketball games and these are avai
 * [Video Analytics for Football games by Sven Degroote at Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0) [3]
 * [Learning to Track and Identify Players
 from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4]
+* [A deep learning ball tracking system in soccer videos](https://www.sciencedirect.com/science/article/pii/S123034021830146X) [5]
 
 # Homography References
-* [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [5]
-* [Mapping Camera Coordinates to a 2D Floor Plan](https://zbigatron.com/mapping-camera-coordinates-to-a-2d-floor-plan/) [6]
+* [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [20]
+* [Mapping Camera Coordinates to a 2D Floor Plan](https://zbigatron.com/mapping-camera-coordinates-to-a-2d-floor-plan/) [21]
 
