@@ -31,6 +31,7 @@ proceeded to perform erosion and dilation of the image in order to get rid of ar
 
 <img width="1302" alt="Court" src="https://user-images.githubusercontent.com/179457/70851421-323c6280-1e95-11ea-80b9-dde97f12cf1d.png">
 
+Action: More detailed info (including code examples) are required.
 
 ## Persons Detection ✅
 
