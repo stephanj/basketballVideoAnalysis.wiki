@@ -23,7 +23,7 @@ Based on [Player Tracking and Analysis of Basketball Plays](https://web.stanford
 
 ## Court Detection 
 
-Explained in "Court Reconstruction for Camera Calibration in Broadcast Basketball Videos" [2]
+Explained in [Court Reconstruction for Camera Calibration in Broadcast Basketball Videos](https://people.cs.nctu.edu.tw/~yushuen/data/BasketballVideo15.pdf) [2]
 
 > The video frames that we obtained from Youtube were initially converted from the BGR to the HSV (hue, saturation
 and value) color model. We then focused on the H-plane in order to create a binary model of the system. Then, we
