@@ -12,7 +12,7 @@ We'll use Python as the main language but eventually a Java version with [DeepLe
 
 Based on [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) the following machine learning models need to be created.
 
-![Models](https://user-images.githubusercontent.com/179457/70849132-c947f100-1e7a-11ea-944c-f4c8e324519c.png)
+<img width="960" alt="Models" src="https://user-images.githubusercontent.com/179457/70849391-f34ee280-1e7d-11ea-8044-db5b78b07ba9.png">
 
 1) Court Detection - find lines of the court;
 2) Player Detection - detect individuals standing on the court;
