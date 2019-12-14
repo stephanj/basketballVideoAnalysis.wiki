@@ -118,11 +118,21 @@ Over the past 5 years I've recorded my son's basketball games and these are avai
 
 # Architecture
 
-Once all the models are in working these can be integrated using an architecture explained by [ML6](https://ml6.eu/) at [Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0) [3].
+Once it comes to the architecture we're back on solid ground and have enough experience to make something beautiful.
+
+The machine learning models can get integrated using an architecture explained by [ML6](https://ml6.eu/) at [Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0) [3].
 
 <img width="768" alt="GoogleArchitecture" src="https://user-images.githubusercontent.com/179457/70849711-87bb4400-1e82-11ea-8c75-a94f2fee1446.png">
 
-The architecture is based on Google Cloud solution but I'm convinced this can also be accomplished using Amazon, IBM or even the Microsoft cloud services.
+As you can see the architecture is based on Google Cloudbut I'm convinced this can also be accomplished using Amazon, IBM or even Microsoft cloud services.
+
+## Data crunching
+
+As explained in [3] some models will only need one video frame others will need multiple frames sorted by a  timestamp (time-series) to analyse for example player movement.  
+
+A possible approach could be accomplished as follows:
+
+<img width="807" alt="datacrunching" src="https://user-images.githubusercontent.com/179457/70849976-a3741980-1e85-11ea-8cf3-ce58567f6180.png">
 
 # ML Sporting references
 
