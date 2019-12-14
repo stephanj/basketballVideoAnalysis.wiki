@@ -55,7 +55,7 @@ problem, because frontal views of faces or numbers are very rare from a single c
 
 > By having the dimensions of the court, we are able to find a 3x3 homography matrix that is computed using an affine transform. Each player’s position is then multiplied by the homography matrix that projects them into the model court.
 
-A Python example on how to use the OpenCV Homography algorithm can be seen below.  This is based on the related [online article](https://www.learnopencv.com/homography-examples-using-opencv-python-c/) by Satya Mallick.
+A Python example on how to use the OpenCV Homography algorithm can be seen below.  This is based on the [online article](https://www.learnopencv.com/homography-examples-using-opencv-python-c/) by Satya Mallick.
 
     #!/usr/bin/env python
     
