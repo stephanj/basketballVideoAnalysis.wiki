@@ -108,7 +108,7 @@ A Python example on how to use the OpenCV Homography algorithm can be seen below
 
 ## More Advanced Machine Learning Models
 
-In a future version of the project we could also consider adding Start of Game (SoC), Track Ball and Goal machine learning models. 
+In a future version of the project we could also consider adding Start of Game (SoC), Track Ball and Goal (score) machine learning models. 
 
 ### Start of Game (SoG) 
 
