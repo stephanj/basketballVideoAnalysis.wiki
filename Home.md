@@ -71,8 +71,6 @@ After performing this step, we significantly boost precision to 97% while retain
 
 See also [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf).
 
-
-
 ## Players Tracking 
 
 Excerpt from [Learning to Track and Identify Players from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4].
@@ -149,6 +147,21 @@ Another idea (when possible) is to do OCR of the score board and see when the sc
 
 Further research is required and suggestions are always welcome.
 
+# Ensemble Learning
+
+Once we have the different models working we'll most likely need to "stack" them.  Basically using the output from one model as the input for another one.  Or combine similar models  to obtain a better predictive performance.
+
+See also [A Comprehensive Guide to Ensemble Learning (with Python codes)](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/)
+
+One technique of ensemble learning is stacking.
+
+> Stacking is a way to ensemble multiple classifications. The point of stacking is to explore a space of different models for the same problem. The idea is that you can attack a learning problem with different types of models which are capable to learn some part of the problem, but not the whole space of the problem. So, you can build multiple different learners and you use them to build an intermediate prediction, one prediction for each learned model. Then you add a new model which learns from the intermediate predictions the same target.
+
+> This final model is said to be stacked on the top of the others, hence the name. Thus, you might improve your overall performance, and often you end up with a model which is better than any individual intermediate model. 
+
+![stacking](https://user-images.githubusercontent.com/179457/70852196-09b96600-1e9f-11ea-8f7a-d289dc7ec9e5.png)
+
+https://www.geeksforgeeks.org/stacking-in-machine-learning/
 
 # Training Data
 
