@@ -63,6 +63,8 @@ problem, because frontal views of faces or numbers are very rare from a single c
 
 ## Court Mapping via Homography
 
+A homography is a perspective transformation of a plane (in our case a basketball court) from one camera view into a different.  Basically with a perspective transformation you can map 3D points onto 2D image using a transformation matrix.
+
 <img width="1135" alt="Mapping" src="https://user-images.githubusercontent.com/179457/70849554-488bf380-1e80-11ea-96ce-acbbd0dd2e50.png">
 
 > By having the dimensions of the court, we are able to find a 3x3 homography matrix that is computed using an affine transform. Each player’s position is then multiplied by the homography matrix that projects them into the model court.
