@@ -56,6 +56,10 @@ problem, because frontal views of faces or numbers are very rare from a single c
 
 > By having the dimensions of the court, we are able to find a 3x3 homography matrix that is computed using an affine transform. Each player’s position is then multiplied by the homography matrix that projects them into the model court.
 
+See also this more scientific paper on (A Two-point Method for PTZ Camera Calibration in Sports)[https://www.groundai.com/project/a-two-point-method-for-ptz-camera-calibration-in-sports/1] [22]
+
+![A Two-point Method for PTZ Camera Calibration in Sports](https://user-images.githubusercontent.com/179457/70851334-1edcc780-1e94-11ea-8ede-1ec30cb5d861.jpg)
+
 A Python example on how to use the OpenCV Homography algorithm can be seen below.  This is based on the [online article](https://www.learnopencv.com/homography-examples-using-opencv-python-c/) by Satya Mallick.
 
     #!/usr/bin/env python
@@ -148,4 +152,5 @@ from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami
 # Homography References
 * [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [20]
 * [Mapping Camera Coordinates to a 2D Floor Plan](https://zbigatron.com/mapping-camera-coordinates-to-a-2d-floor-plan/) [21]
+* (A Two-point Method for PTZ Camera Calibration in Sports)[https://www.groundai.com/project/a-two-point-method-for-ptz-camera-calibration-in-sports/1] [22]
 
