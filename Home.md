@@ -53,7 +53,7 @@ You can find a working example with [Yolo](https://pjreddie.com/darknet/yolo/) a
 
 Another approach is using Convolutional Neural Networks like TensorFlow.  More details on the different model architectures can be in [A 2019 Guide to Object Detection](https://heartbeat.fritz.ai/a-2019-guide-to-object-detection-9509987954c3).
 
-Note to self: Research the Mask R-CNN approach.
+Note to self: [Try out the Mask R-CNN example](https://github.com/matterport/Mask_RCNN)
 
 ## Player Detection and Color Classification
 
