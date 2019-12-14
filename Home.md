@@ -23,6 +23,8 @@ Based on [Player Tracking and Analysis of Basketball Plays](https://web.stanford
 
 ## Court Detection 
 
+Explained in "Court Reconstruction for Camera Calibration in Broadcast Basketball Videos" [2]
+
 > The video frames that we obtained from Youtube were initially converted from the BGR to the HSV (hue, saturation
 and value) color model. We then focused on the H-plane in order to create a binary model of the system. Then, we
 proceeded to perform erosion and dilation of the image in order to get rid of artifacts that were not related to the court. Subsequently, we made use of the Canny edge detector to detect the lines in our system. Finally, we performed the Hough transform in order to detect the straight lines in the system.
@@ -150,8 +152,7 @@ A possible approach could be accomplished as follows:
 * [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) [1]
 * [Court Reconstruction for Camera Calibration in Broadcast Basketball Videos](https://people.cs.nctu.edu.tw/~yushuen/data/BasketballVideo15.pdf) [2]
 * [Video Analytics for Football games by Sven Degroote at Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0) [3]
-* [Learning to Track and Identify Players
-from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4]
+* [Learning to Track and Identify Players from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4]
 * [A deep learning ball tracking system in soccer videos](https://www.sciencedirect.com/science/article/pii/S123034021830146X) [5]
 
 # Homography References
