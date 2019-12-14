@@ -110,7 +110,7 @@ Another idea (when possible) is to do OCR of the score board and see when the sc
 Further research is required and suggestions are always welcome.
 
 
-## Training Data
+# Training Data
 
 Over the past 5 years I've recorded my son's basketball games and these are available on [YouTube](https://www.youtube.com/channel/UCXKvUa3P3C_FmboKzNSs3cg/videos).  We have thousands of hours of training data which we can use to test and train our machine learning models!
 
