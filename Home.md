@@ -16,10 +16,9 @@ Based on [Player Tracking and Analysis of Basketball Plays](https://web.stanford
 
 1) Court Detection - find lines of the court;
 2) Person Detection - detect individuals;
-3) Player Detection - players detection standing on the court;
-4) Player and Color Classification - Separate these individuals into two teams;
-5) Player Tracking - Keep positions information frame by frame;
-6) Mapping via Homography - translate onto a court
+3) Player Detection and Color Classification - players detection standing on the court and separate these individuals into two teams;
+4) Player Tracking - Keep positions information frame by frame;
+5) Mapping via Homography - translate onto a court
 
 
 ## Court Detection 
@@ -42,9 +41,7 @@ system.
 Identifying persons in an image is relatively easy with [YoloV3](https://pjreddie.com/darknet/yolo/) and [OpenCV](https://opencv.org/).
 The above image was accomplished based on an example developed by [Arun Ponnusamy](https://github.com/arunponnusamy/object-detection-opencv) using Yolo and OpenCV.
 
-## Players Detection on Court
-
-## Color Classification for Team Players detection
+## Player Detection and Color Classification
 
 ## Players Tracking 
 
