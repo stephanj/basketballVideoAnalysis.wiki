@@ -15,10 +15,11 @@ Based on [Player Tracking and Analysis of Basketball Plays](https://web.stanford
 <img width="960" alt="Models" src="https://user-images.githubusercontent.com/179457/70849391-f34ee280-1e7d-11ea-8044-db5b78b07ba9.png">
 
 1) Court Detection - find lines of the court;
-2) Player Detection - detect individuals standing on the court;
-3) Color Classification - Separate these individuals into two teams;
-4) Player Tracking - Keep positions information frame by frame;
-5) Mapping via Homography - translate onto a court
+2) Person Detection - detect individuals;
+3) Player Detection - players detection standing on the court;
+4) Player and Color Classification - Separate these individuals into two teams;
+5) Player Tracking - Keep positions information frame by frame;
+6) Mapping via Homography - translate onto a court
 
 
 ## Court Detection 
@@ -34,18 +35,20 @@ detect the lines in our system. Finally, we performed the
 Hough transform in order to detect the straight lines in the
 system.
 
-## Player Detection
+## Persons Detection
 
 ![persons](https://user-images.githubusercontent.com/179457/70849159-02806100-1e7b-11ea-8c16-e68f8865e9ea.jpg)
 
 Identifying persons in an image is relatively easy with [YoloV3](https://pjreddie.com/darknet/yolo/).
 The above image was accomplished with the following tools and Python app.
 
-## Color Classification
+## Players Detection on Court
 
-## Player Tracking 
+## Color Classification for Team Players detection
 
-## Mapping via Homography
+## Players Tracking 
+
+## Court Mapping via Homography
 
 
 # Sporting references
