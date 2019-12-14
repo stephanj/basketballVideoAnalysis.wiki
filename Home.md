@@ -34,10 +34,24 @@ proceeded to perform erosion and dilation of the image in order to get rid of ar
 
 ## Persons Detection ✅
 
+Object detection locates the presence of an object in an image and draws a bounding box around that object, in our case this would be a person.  
+
+Common Object Detection model architectures are :
+
+* R-CNN
+* Fast R-CNN
+* Faster R-CNN
+* Mask R-CNN
+* SSD (Single Shot MultiBox Defender)
+* YOLO (You Only Look Once)
+* Objects as Points
+* Data Augmentation Strategies for Object Detection 
+
+You can find a working example with [Yolo](https://pjreddie.com/darknet/yolo/) and [OpenCV](https://opencv.org/) by [Arun Ponnusamy](https://github.com/arunponnusamy/object-detection-opencv).  The result is shown below.
+
 ![persons](https://user-images.githubusercontent.com/179457/70849159-02806100-1e7b-11ea-8c16-e68f8865e9ea.jpg)
 
-Identifying persons in an image is relatively easy with [YoloV3](https://pjreddie.com/darknet/yolo/) and [OpenCV](https://opencv.org/).
-The above image was accomplished based on an example developed by [Arun Ponnusamy](https://github.com/arunponnusamy/object-detection-opencv).
+Another approach is using Mask R-CNN using Convolutional Neural Networks like TensorFlow.  More details on the different model architectures can be in [A 2019 Guide to Object Detection](https://heartbeat.fritz.ai/a-2019-guide-to-object-detection-9509987954c3).
 
 ## Player Detection and Color Classification
 
@@ -51,6 +65,8 @@ logistic regression classifier [32] that maps image patches to team labels (Team
 After performing this step, we significantly boost precision to 97% while retaining a recall level of 74%. Figure 1(b) shows some team classification results.
 
 See also [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf).
+
+
 
 ## Players Tracking 
 
