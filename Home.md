@@ -2,7 +2,7 @@
 
 This open source machine learning project aims to analyse (home made) sports videos. 
 
-For starters we'll focus on Basketball games but the algorithms and models used should be applicable to any sport which has players and a court. 
+For starters we'll focus on Basketball games but the machine learning models used should be applicable to any sport which has players and a court. 
 
 Out of scope (for now) is scoring by a player as this is a bit more complicated to achieve.
 
