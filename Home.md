@@ -149,7 +149,7 @@ Further research is required and suggestions are always welcome.
 
 # Ensemble Learning
 
-Once we have the different models working we'll most likely need to "stack" them.  Basically using the output from one model as the input for another one.  Or combine similar models  to obtain a better predictive performance.
+Once we have the different models working we'll most likely need to "stack" them.  Basically using the output from one model as the input for another one.  Or combine similar models to obtain a better predictive performance.
 
 See also [A Comprehensive Guide to Ensemble Learning (with Python codes)](https://www.analyticsvidhya.com/blog/2018/06/comprehensive-guide-for-ensemble-models/)
 
@@ -186,6 +186,12 @@ As explained in [3] some models will only need one video frame others will need 
 A possible approach could be accomplished as follows:
 
 <img width="807" alt="datacrunching" src="https://user-images.githubusercontent.com/179457/70849976-a3741980-1e85-11ea-8cf3-ce58567f6180.png">
+
+# Commercial solutions
+
+* [Second Spectrum](https://www.secondspectrum.com/index.html). See also this non technical [TED talk by Rajiv Mageswaran](https://www.ted.com/talks/rajiv_maheswaran_the_math_behind_basketball_s_wildest_moves).  
+* [PlaySight](https://playsight.com/) has an AI solution to analyse sport games.
+* Any others?
 
 # ML Sporting references
 
