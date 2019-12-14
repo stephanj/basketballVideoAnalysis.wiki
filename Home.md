@@ -45,6 +45,12 @@ The above image was accomplished based on an example developed by [Arun Ponnusam
 
 ## Players Tracking 
 
+> Face recognition is infeasible in this domain, because image resolution is too low even for human to identify
+players. Recognising jersey numbers is possible, but still very challenging. We tried to use image thresholding to
+detect candidate regions of numbers, and run an OCR to recognise them. However, we got very poor results because image thresholding cannot reliably detect numbers, and the off-the-shelf OCR is unable to recognise numbers on deformed jerseys. Frequent pose and orientation changes of players further complicate the
+problem, because frontal views of faces or numbers are very rare from a single camera view. We adopt a different approach, ignoring face and number recognition, and instead focusing on identification of players as entities. We extract several visual features from the entire body of players. These features can be faces, numbers on the jersey, skin or hair colors. By combining all these weak features together into a novel Conditional Random Field (CRF), the system is able to automatically identify sports players, even in video frames taken from a single pan-tilt-zoom camera. [4]
+
+
 ## Court Mapping via Homography
 
 
