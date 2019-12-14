@@ -65,7 +65,7 @@ problem, because frontal views of faces or numbers are very rare from a single c
 
 > By having the dimensions of the court, we are able to find a 3x3 homography matrix that is computed using an affine transform. Each player’s position is then multiplied by the homography matrix that projects them into the model court.
 
-See also this more scientific paper on (A Two-point Method for PTZ Camera Calibration in Sports)[https://www.groundai.com/project/a-two-point-method-for-ptz-camera-calibration-in-sports/1] [22]
+See also this scientific paper on [A Two-point Method for PTZ Camera Calibration in Sports](https://www.groundai.com/project/a-two-point-method-for-ptz-camera-calibration-in-sports/1) [22]
 
 ![A Two-point Method for PTZ Camera Calibration in Sports](https://user-images.githubusercontent.com/179457/70851334-1edcc780-1e94-11ea-8ede-1ec30cb5d861.jpg)
 
