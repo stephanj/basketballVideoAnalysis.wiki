@@ -23,16 +23,12 @@ Based on [Player Tracking and Analysis of Basketball Plays](https://web.stanford
 
 ## Court Detection 
 
-> The video frames that we obtained from Youtube were
-initially converted from the BGR to the HSV (hue, saturation
-and value) color model. We then focused on the H-plane
-in order to create a binary model of the system. Then, we
-proceeded to perform erosion and dilation of the image in
-order to get rid of artifacts that were not related to the court.
-Subsequently, we made use of the Canny edge detector to
-detect the lines in our system. Finally, we performed the
-Hough transform in order to detect the straight lines in the
-system.
+> The video frames that we obtained from Youtube were initially converted from the BGR to the HSV (hue, saturation
+and value) color model. We then focused on the H-plane in order to create a binary model of the system. Then, we
+proceeded to perform erosion and dilation of the image in order to get rid of artifacts that were not related to the court. Subsequently, we made use of the Canny edge detector to detect the lines in our system. Finally, we performed the Hough transform in order to detect the straight lines in the system.
+
+<img width="1302" alt="Court" src="https://user-images.githubusercontent.com/179457/70851421-323c6280-1e95-11ea-80b9-dde97f12cf1d.png">
+
 
 ## Persons Detection
 
@@ -42,6 +38,15 @@ Identifying persons in an image is relatively easy with [YoloV3](https://pjreddi
 The above image was accomplished based on an example developed by [Arun Ponnusamy](https://github.com/arunponnusamy/object-detection-opencv).
 
 ## Player Detection and Color Classification
+
+<img width="969" alt="PlayerDetection" src="https://user-images.githubusercontent.com/179457/70851455-ac6ce700-1e95-11ea-9023-cac328f030e6.png">
+
+Excerpt from "Learning to Track and Identify Players from Broadcast Sports Videos" [4].
+
+>In order to reduce the number of false positive detections, we use the fact that players of the same team wear
+jerseys whose colors are different from the spectators, referees, and the other team. Specifically, we train a
+logistic regression classifier [32] that maps image patches to team labels (Team A, Team B, and other), where image patches are represented by RGB color histograms. We can then filter out false positive detections (spectators and referees) and, at the same time, group detections into their respective teams. Notice that it is possible to add color features to the DPM detector and train a player detector for a specific team [33]. However, [33] requires a larger labeled training data, while the proposed method only needs a handful examples.
+After performing this step, we significantly boost precision to 97% while retaining a recall level of 74%. Figure 1(b) shows some team classification results.
 
 ## Players Tracking 
 
