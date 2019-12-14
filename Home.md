@@ -6,8 +6,26 @@ For starters we'll focus on Basketball games but the techniques used should be a
 
 Out of scope (for now) is scoring by a player as this is a bit more complicated to achieve.
 
+We'll use Python as the main language but eventually a Java version with [DeepLearning4J](https://deeplearning4j.org/) would also be an interesting project.
+
 # Machine Learning Models
 
+![Models](https://user-images.githubusercontent.com/179457/70849132-c947f100-1e7a-11ea-944c-f4c8e324519c.png)
+
+## Court Detection 
+
+## Person Detection
+
+![persons](https://user-images.githubusercontent.com/179457/70849159-02806100-1e7b-11ea-8c16-e68f8865e9ea.jpg)
+
+Identifying persons in an image is relatively easy with [YoloV3](https://pjreddie.com/darknet/yolo/).
+The above image was accomplished with the following tools and Python app.
+
+## Player Detection
+
+## Player Tracking 
+
+## Mapping
 
 
 # Sporting references
