@@ -48,7 +48,7 @@ Common Object Detection model architectures are :
 * Objects as Points
 * Data Augmentation Strategies for Object Detection 
 
-You can find a working example with [Yolo](https://pjreddie.com/darknet/yolo/) and [OpenCV](https://opencv.org/) by [Arun Ponnusamy](https://github.com/arunponnusamy/object-detection-opencv).  The result is shown below.
+You can find a [working example by Arun Ponnusamy](https://github.com/arunponnusamy/object-detection-opencv) using [Yolo](https://pjreddie.com/darknet/yolo/) and [OpenCV](https://opencv.org/).  The result image is shown below.
 
 ![persons](https://user-images.githubusercontent.com/179457/70849159-02806100-1e7b-11ea-8c16-e68f8865e9ea.jpg)
 
