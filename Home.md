@@ -39,7 +39,7 @@ system.
 
 ![persons](https://user-images.githubusercontent.com/179457/70849159-02806100-1e7b-11ea-8c16-e68f8865e9ea.jpg)
 
-Identifying persons in an image is relatively easy with [YoloV3](https://pjreddie.com/darknet/yolo/) and OpenCV.
+Identifying persons in an image is relatively easy with [YoloV3](https://pjreddie.com/darknet/yolo/) and [OpenCV](https://opencv.org/).
 The above image was accomplished based on an example developed by [Arun Ponnusamy](https://github.com/arunponnusamy/object-detection-opencv) using Yolo and OpenCV.
 
 ## Players Detection on Court
