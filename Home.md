@@ -101,6 +101,7 @@ If we want to solution to automatically analyse a video we could also considerin
 
 Tracking the ball will be a requirement when we want to achieve scoring analytics.  Some very interesting research studies have been published on this subject : [A deep learning ball tracking system in soccer videos](https://www.sciencedirect.com/science/article/pii/S123034021830146X) [5]
 
+An example of tracking a large ball using OpenCV can be found [here](https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/).
 
 ### Goal 
 
