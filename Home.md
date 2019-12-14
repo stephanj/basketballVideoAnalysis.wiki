@@ -51,7 +51,7 @@ The above image was accomplished based on an example developed by [Arun Ponnusam
 ## Court Mapping via Homography
 
 
-# Sporting references
+# ML Sporting references
 
 * [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) [1]
 * [Court Reconstruction for Camera Calibration in Broadcast Basketball Videos](https://people.cs.nctu.edu.tw/~yushuen/data/BasketballVideo15.pdf) [2]
