@@ -21,7 +21,7 @@ Based on the [Player Tracking and Analysis of Basketball Plays](https://web.stan
 5) Mapping via Homography - translate onto a court
 
 
-## Court Detection 
+## [Court Detection](https://github.com/stephanj/basketballVideoAnalysis/wiki/Court-Detection)
 
 Explained in [Court Reconstruction for Camera Calibration in Broadcast Basketball Videos](https://people.cs.nctu.edu.tw/~yushuen/data/BasketballVideo15.pdf) [2]
 
