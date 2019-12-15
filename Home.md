@@ -10,8 +10,6 @@ We'll use Python as the main language but eventually a Java version with [DeepLe
 
 Short (1 and 2) and long term (3 and 4) project goals.
 
-Short (1 and 2) and long term (3 and 4) project goals.
-
 1. Player tracking per team.
 2. Video mapping onto 2D basketball court.
 3. Game play action detection (with tagging) and analytics
