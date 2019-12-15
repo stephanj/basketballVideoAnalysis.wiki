@@ -147,6 +147,7 @@ An example of tracking a large ball using OpenCV can be found [here](https://www
 
 ![posetrack](https://user-images.githubusercontent.com/179457/70861877-7e8aaf80-1f34-11ea-9049-a48fb16f8135.gif)
 
+A must read related document is [Sports Analytics With Computer Vision](http://openworks.wooster.edu/cgi/viewcontent.cgi?article=10456&context=independentstudy) [7].
 
 ### Shot Detection
 
