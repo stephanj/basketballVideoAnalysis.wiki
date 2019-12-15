@@ -84,6 +84,10 @@ jerseys whose colors are different from the spectators, referees, and the other 
 logistic regression classifier [32] that maps image patches to team labels (Team A, Team B, and other), where image patches are represented by RGB color histograms. We can then filter out false positive detections (spectators and referees) and, at the same time, group detections into their respective teams. Notice that it is possible to add color features to the DPM detector and train a player detector for a specific team [33]. However, [33] requires a larger labeled training data, while the proposed method only needs a handful examples.
 After performing this step, we significantly boost precision to 97% while retaining a recall level of 74%. Figure 1(b) shows some team classification results.
 
+<img width="876" alt="segmentation" src="https://user-images.githubusercontent.com/179457/70866016-8f531980-1f64-11ea-854b-a751dd59ab3d.png">
+
+The Mask R-CNN application allows us to extract the segmented image of each identified person.  Classifying these per color would allow us to identify if a person is part of the team within the court dimensions (todo).
+
 See also [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf).
 
 ## [Players Tracking](https://github.com/stephanj/basketballVideoAnalysis/wiki/Players-Tracking)
