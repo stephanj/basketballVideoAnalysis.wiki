@@ -139,6 +139,14 @@ Tracking the ball will be a requirement when we want to achieve scoring analytic
 
 An example of tracking a large ball using OpenCV can be found [here](https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/).
 
+### Shot Detection
+
+Another very interesting machine learning model that we can use is the open source project on [basketball shot detection and analysis](https://github.com/browlm13/Basketball-Shot-Detection) shared by [Rembert Daems](https://www.linkedin.com/in/rembert-daems/) (Thanks for the info).  
+
+> This program is able to detect when a shot occurs and fill in the balls flight from captured data. It calculates the balls initial velocity and launch angle. It is able to estimate the balls flight perpendicular to the camera plane (The z axis) using a single camera. The program is also able to detect when the balls flight is interrupted by another object and will drop those data points.
+
+![shot_2](https://user-images.githubusercontent.com/179457/70861665-990f5980-1f31-11ea-866e-5d14fa02db0b.gif)
+
 ### Goal (Score)
 
 Eventually we also want to have a model which can identify when a player makes a goal (in basketball this can be a free throw which is one point, two or three points).   As confirmed by the ML6 presentation, different Goal modals will need to be combined.  For example audio peaks could be an indication that a goal was made, of course ball tracking towards to hoop and "entering" the "ring" are all events which could identify a goal. 
