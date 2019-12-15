@@ -71,7 +71,7 @@ Another approach is using Convolutional Neural Networks like TensorFlow.  More d
 
 Mask R-CCN allows us to segment the foreground object from the background as shown in this [Mask R-CNN example](https://github.com/matterport/Mask_RCNN) and the image below.  This will help in the next model where we'll detect a player and based on color classification link them to a team. 
 
-![Mask_RCNN](https://user-images.githubusercontent.com/179457/70852060-47b58a80-1e9d-11ea-9026-612d746cc4d8.png)
+![output](https://user-images.githubusercontent.com/179457/70865878-af81d900-1f62-11ea-85d1-44db19a0f7f3.jpg)
 
 ## [Player Detection and Color Classification](https://github.com/stephanj/basketballVideoAnalysis/wiki/Player-Detection-and-Color-Classification)
 
