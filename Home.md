@@ -1,10 +1,12 @@
 # Welcome to the Machine Learning project for Sports Video Analysis!
 
-This open source machine learning project aims to analyse (home made) sports videos. 
+The mission is to develop an open source machine learning solution which will use computer vision to analyse (home made) sports videos. 
 
-For starters we'll focus on Basketball games but the machine learning models used should be applicable to any sport which has players and a court. 
+For starters I want to focus on Basketball games but the solution should also be applicable to any sport which has players and a court. 
 
-We'll use Python as the main language but eventually a Java version with [DeepLearning4J](https://deeplearning4j.org/) would also be an interesting project.
+Further documentation, code examples and eventually a working open-source solution will get published on GitHub.
+
+Feel free to contact me if you want to help out, have suggestions or know about existing open source projects that we can (re)use.
 
 # Project Goals
 
