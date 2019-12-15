@@ -10,7 +10,7 @@ We'll use Python as the main language but eventually a Java version with [DeepLe
 
 # Machine Learning Models
 
-Based on thw [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) paper, the following machine learning models need to be created.
+Based on the [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) paper, the following machine learning models need to be created.
 
 <img width="960" alt="Models" src="https://user-images.githubusercontent.com/179457/70849391-f34ee280-1e7d-11ea-8044-db5b78b07ba9.png">
 
