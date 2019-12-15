@@ -101,7 +101,7 @@ Once we can identify a body pose the direction can be calculated and these can b
 
 ## [Court Mapping via Homography](https://github.com/stephanj/basketballVideoAnalysis/wiki/Court-Mapping-via-Homography)
 
-How can we map a player in a 3D video onto a 2d court?
+How can we map a player in a video onto a 2D court?
 
 A homography is a perspective transformation of a plane (in our case a basketball court) from one camera view into a different.  Basically with a perspective transformation you can map 3D points onto 2D image using a transformation matrix.
 
