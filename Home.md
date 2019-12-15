@@ -8,6 +8,17 @@ Out of scope (for now) is scoring by a player as this is a bit more complicated 
 
 We'll use Python as the main language but eventually a Java version with [DeepLearning4J](https://deeplearning4j.org/) would also be an interesting project.
 
+# Project Goals
+
+Short (1 and 2) and long term (3 and 4) project goals.
+
+1. Player tracking per team
+2. 3D plays mapping onto 2D court to allow plays analysis
+3. Game action analysis (shot attempts, one, two and three points attempts, scores, etc.) 
+4. More advanced game analysis like lay-up, dunk, pick & roll, etc.)
+
+Other suggestions are of course welcome.
+
 # Machine Learning Models
 
 Based on the [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf) paper, the following machine learning models need to be created.
