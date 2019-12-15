@@ -13,7 +13,7 @@ We'll use Python as the main language but eventually a Java version with [DeepLe
 Short (1 and 2) and long term (3 and 4) project goals.
 
 1. Player tracking per team
-2. 3D plays mapping onto 2D court to allow plays analysis
+2. Map video onto a 2D court to allow plays analysis
 3. Game action analysis (shot attempts, one, two and three points attempts, scores, etc.) 
 4. More advanced game analysis like lay-up, dunk, pick & roll, etc.)
 
