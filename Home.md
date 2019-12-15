@@ -4,8 +4,6 @@ This open source machine learning project aims to analyse (home made) sports vid
 
 For starters we'll focus on Basketball games but the machine learning models used should be applicable to any sport which has players and a court. 
 
-Out of scope (for now) is scoring by a player as this is a bit more complicated to achieve.
-
 We'll use Python as the main language but eventually a Java version with [DeepLearning4J](https://deeplearning4j.org/) would also be an interesting project.
 
 # Project Goals
