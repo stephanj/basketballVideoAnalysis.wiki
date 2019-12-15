@@ -200,6 +200,7 @@ A possible approach could be accomplished as follows:
 * [Video Analytics for Football games by Sven Degroote at Devoxx Belgium 2019](https://www.youtube.com/watch?v=171cDTeK3D0) [3]
 * [Learning to Track and Identify Players from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4]
 * [A deep learning ball tracking system in soccer videos](https://www.sciencedirect.com/science/article/pii/S123034021830146X) [5]
+* [Shot Detection project on GitHub](https://github.com/browlm13/Basketball-Shot-Detection) [6]
 
 # Homography References
 * [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [20]
