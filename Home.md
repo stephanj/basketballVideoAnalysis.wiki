@@ -141,6 +141,8 @@ An example of tracking a large ball using OpenCV can be found [here](https://www
 
 ### Pose estimator
 
+<img width="762" alt="Shot" src="https://user-images.githubusercontent.com/179457/70861945-90208700-1f35-11ea-8b2b-8fd29b9bc912.png">
+
 > Alpha Pose is the “first real-time multi-person system to jointly detect human body, hand, and facial key points (in total 130 key points) on single images,”. The solution is capable of taking in an image and detecting key points (eyes, nose, various joints, etc.) on all human figures in the image. This allows the full description of a human pose in an image.
 
 [Alpha Pose](https://www.mvig.org/research/alphapose.html) can potentially be a building block to detect shots, layups, dunks etc.
