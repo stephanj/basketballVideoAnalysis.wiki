@@ -184,6 +184,12 @@ Another very interesting machine learning model that we can use is the open sour
 
 ![shot_2](https://user-images.githubusercontent.com/179457/70861665-990f5980-1f31-11ea-866e-5d14fa02db0b.gif)
 
+### Actions recognition
+
+[Simone Francia](https://www.linkedin.com/in/simone-francia-365aa910a/) developed a [basketball action recognition dataset](https://github.com/simonefrancia/SpaceJam) as shown in the video below.   I've contacted Simone to get more details how his dataset can be used.
+
+<img width="2025" alt="defence" src="https://user-images.githubusercontent.com/179457/70864235-8eb08800-1f50-11ea-9ddc-7195557748bb.png">
+
 ### Goal (Score)
 
 Eventually we also want to have a model which can identify when a player makes a goal (in basketball this can be a free throw which is one point, two or three points).   As confirmed by the ML6 presentation, different Goal modals will need to be combined.  For example audio peaks could be an indication that a goal was made, of course ball tracking towards to hoop and "entering" the "ring" are all events which could identify a goal. 
