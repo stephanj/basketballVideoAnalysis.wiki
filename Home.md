@@ -15,7 +15,7 @@ Based on the [Player Tracking and Analysis of Basketball Plays](https://web.stan
 <img width="960" alt="Models" src="https://user-images.githubusercontent.com/179457/70849391-f34ee280-1e7d-11ea-8044-db5b78b07ba9.png">
 
 1) Court Detection - find lines of the court
-2) Person Detection - detect individuals
+2) Person Detection - detect individuals ✅
 3) Player Detection and Color Classification - players detection standing on the court and separate these individuals into two teams
 4) Player Tracking - Keep positions information frame by frame
 5) Mapping via Homography - translate onto a court
@@ -33,7 +33,7 @@ proceeded to perform erosion and dilation of the image in order to get rid of ar
 
 Action: More detailed info (including code examples) are required.
 
-## Persons Detection ✅
+## [Persons Detection](https://github.com/stephanj/basketballVideoAnalysis/wiki/Persons-Detection)
 
 Object detection locates the presence of an object in an image and draws a bounding box around that object, in our case this would be a person.  
 
@@ -71,7 +71,7 @@ After performing this step, we significantly boost precision to 97% while retain
 
 See also [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf).
 
-## Players Tracking 
+## [Players Tracking](https://github.com/stephanj/basketballVideoAnalysis/wiki/Players-Tracking)
 
 Excerpt from [Learning to Track and Identify Players from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4].
 
@@ -80,7 +80,7 @@ players. Recognising jersey numbers is possible, but still very challenging. We 
 detect candidate regions of numbers, and run an OCR to recognise them. However, we got very poor results because image thresholding cannot reliably detect numbers, and the off-the-shelf OCR is unable to recognise numbers on deformed jerseys. Frequent pose and orientation changes of players further complicate the
 problem, because frontal views of faces or numbers are very rare from a single camera view. We adopt a different approach, ignoring face and number recognition, and instead focusing on identification of players as entities. We extract several visual features from the entire body of players. These features can be faces, numbers on the jersey, skin or hair colors. By combining all these weak features together into a novel Conditional Random Field (CRF), the system is able to automatically identify sports players, even in video frames taken from a single pan-tilt-zoom camera.
 
-## Court Mapping via Homography
+## [Court Mapping via Homography](https://github.com/stephanj/basketballVideoAnalysis/wiki/Court-Mapping-via-Homography)
 
 A homography is a perspective transformation of a plane (in our case a basketball court) from one camera view into a different.  Basically with a perspective transformation you can map 3D points onto 2D image using a transformation matrix.
 
