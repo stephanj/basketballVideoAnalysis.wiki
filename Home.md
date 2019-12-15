@@ -188,7 +188,7 @@ Another very interesting machine learning model that we can use is the open sour
 
 [Simone Francia](https://www.linkedin.com/in/simone-francia-365aa910a/) developed a [basketball action recognition dataset](https://github.com/simonefrancia/SpaceJam) as shown in the video below.   I've contacted Simone to get more details how his dataset can be used.
 
-<img width="2025" alt="defence" src="https://user-images.githubusercontent.com/179457/70864235-8eb08800-1f50-11ea-9ddc-7195557748bb.png">
+[<img width="2025" alt="defence" src="https://user-images.githubusercontent.com/179457/70864235-8eb08800-1f50-11ea-9ddc-7195557748bb.png">](https://www.youtube.com/watch?v=PEziTgHx4cA)
 
 ### Goal (Score)
 
