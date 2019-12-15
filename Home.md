@@ -139,6 +139,15 @@ Tracking the ball will be a requirement when we want to achieve scoring analytic
 
 An example of tracking a large ball using OpenCV can be found [here](https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/).
 
+### Pose estimator
+
+> Alpha Pose is the “first real-time multi-person system to jointly detect human body, hand, and facial key points (in total 130 key points) on single images,”. The solution is capable of taking in an image and detecting key points (eyes, nose, various joints, etc.) on all human figures in the image. This allows the full description of a human pose in an image.
+
+[Alpha Pose](https://www.mvig.org/research/alphapose.html) can potentially be a building block to detect shots, layups, dunks etc.
+
+![posetrack](https://user-images.githubusercontent.com/179457/70861877-7e8aaf80-1f34-11ea-9049-a48fb16f8135.gif)
+
+
 ### Shot Detection
 
 Another very interesting machine learning model that we can use is the open source project on [basketball shot detection and analysis](https://github.com/browlm13/Basketball-Shot-Detection) shared by [Rembert Daems](https://www.linkedin.com/in/rembert-daems/) (Thanks for the info).  
