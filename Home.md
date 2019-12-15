@@ -52,7 +52,7 @@ You can find a [working example by Arun Ponnusamy](https://github.com/arunponnus
 
 ![persons](https://user-images.githubusercontent.com/179457/70849159-02806100-1e7b-11ea-8c16-e68f8865e9ea.jpg)
 
-Another approach is using Convolutional Neural Networks like TensorFlow.  More details on the different model architectures can be in [A 2019 Guide to Object Detection](https://heartbeat.fritz.ai/a-2019-guide-to-object-detection-9509987954c3).
+Another approach is using Convolutional Neural Networks like TensorFlow.  More details on the different model architectures can be found in [A 2019 Guide to Object Detection](https://heartbeat.fritz.ai/a-2019-guide-to-object-detection-9509987954c3).
 
 Note to self: [Try out the Mask R-CNN example](https://github.com/matterport/Mask_RCNN). I'm hoping this might also help us Color Classify Players?
 
