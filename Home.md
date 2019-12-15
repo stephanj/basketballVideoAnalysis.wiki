@@ -255,6 +255,9 @@ A possible approach could be accomplished as follows:
 * [Sports Analytics With Computer Vision](http://openworks.wooster.edu/cgi/viewcontent.cgi?article=10456&context=independentstudy) [7]
 * [An accurate multi-person pose estimator](https://github.com/MVIG-SJTU/AlphaPose) [8]
 
+# Mask R-CNN 
+* [Mask R-CNN with OpenCV example](https://www.pyimagesearch.com/2018/11/19/mask-r-cnn-with-opencv/)
+
 # Homography References
 * [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [20]
 * [Mapping Camera Coordinates to a 2D Floor Plan](https://zbigatron.com/mapping-camera-coordinates-to-a-2d-floor-plan/) [21]
