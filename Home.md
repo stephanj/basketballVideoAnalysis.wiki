@@ -58,7 +58,7 @@ Note to self: [Try out the Mask R-CNN example](https://github.com/matterport/Mas
 
 ![Mask_RCNN](https://user-images.githubusercontent.com/179457/70852060-47b58a80-1e9d-11ea-9026-612d746cc4d8.png)
 
-## Player Detection and Color Classification
+## [Player Detection and Color Classification](https://github.com/stephanj/basketballVideoAnalysis/wiki/Player-Detection-and-Color-Classification)
 
 <img width="969" alt="PlayerDetection" src="https://user-images.githubusercontent.com/179457/70851455-ac6ce700-1e95-11ea-9023-cac328f030e6.png">
 
