@@ -84,7 +84,7 @@ After performing this step, we significantly boost precision to 97% while retain
 
 ![classification](https://user-images.githubusercontent.com/179457/70867575-317bfd00-1f77-11ea-8eff-e02e7c49014f.png)
 
-The Mask R-CNN application allows us to extract the segmented image of each identified person. Extracting the dominate colors per segmented image should allow us to classify the players by team.  However for some unknown reason the used python code to accomplish this doesn't identify the yellow jersey color (yet).
+The [Mask R-CNN application](https://github.com/stephanj/basketballVideoAnalysis/tree/master/mask-rcnn) allows us to extract the segmented image of each identified person. Extracting the dominate colors per segmented image should allow us to classify the players by team.  However for some unknown reason the used python code to accomplish this doesn't identify the yellow jersey color (yet).
 
 See also [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf).
 
