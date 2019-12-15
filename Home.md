@@ -91,7 +91,17 @@ players. Recognising jersey numbers is possible, but still very challenging. We 
 detect candidate regions of numbers, and run an OCR to recognise them. However, we got very poor results because image thresholding cannot reliably detect numbers, and the off-the-shelf OCR is unable to recognise numbers on deformed jerseys. Frequent pose and orientation changes of players further complicate the
 problem, because frontal views of faces or numbers are very rare from a single camera view. We adopt a different approach, ignoring face and number recognition, and instead focusing on identification of players as entities. We extract several visual features from the entire body of players. These features can be faces, numbers on the jersey, skin or hair colors. By combining all these weak features together into a novel Conditional Random Field (CRF), the system is able to automatically identify sports players, even in video frames taken from a single pan-tilt-zoom camera.
 
+The open source [Alpha Pose project](https://github.com/MVIG-SJTU/AlphaPose) can detect a human body within an image and provide a full description of a human pose.
+
+Alpha Pose is the “first real-time multi-person system to jointly detect human body, hand, and facial key points on single images using 130 key points.
+
+<img width="1850" alt="BodyPose" src="https://user-images.githubusercontent.com/179457/70863757-c537d400-1f4b-11ea-9e29-9015f5b07560.png">
+
+Once we can identify a body pose the direction can be calculated and these can be mapped onto a 2D playing plane/field/court as shown above.
+
 ## [Court Mapping via Homography](https://github.com/stephanj/basketballVideoAnalysis/wiki/Court-Mapping-via-Homography)
+
+How can we map a player in a 3D video onto a 2d court?
 
 A homography is a perspective transformation of a plane (in our case a basketball court) from one camera view into a different.  Basically with a perspective transformation you can map 3D points onto 2D image using a transformation matrix.
 
