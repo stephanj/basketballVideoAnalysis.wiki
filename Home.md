@@ -12,12 +12,14 @@ We'll use Python as the main language but eventually a Java version with [DeepLe
 
 Short (1 and 2) and long term (3 and 4) project goals.
 
-1. Player tracking per team
-2. Map video onto a 2D court to allow plays analysis
-3. Game action analysis (shot attempts, one, two and three points attempts, scores, etc.) 
-4. More advanced game analysis like lay-up, dunk, pick & roll, etc.)
+Short (1 and 2) and long term (3 and 4) project goals.
 
-Similar to this football analytics demo but then for basketball and completely open sourced.
+1. Player tracking per team.
+2. Video mapping onto 2D basketball court.
+3. Game play action detection (with tagging) and analytics
+4. More advanced game analytics like lay-up, dunk, pick & roll, running distance, etc.
+
+Basically similar to the football analytics video shown below but then for basketball and open sourced 😎
 
 [<img width="1908" alt="FootbalAnalysis" src="https://user-images.githubusercontent.com/179457/70863800-28c20180-1f4c-11ea-9774-fd1bcb79e464.png">](https://www.youtube.com/watch?v=hs_v3dv6OUI)
 
