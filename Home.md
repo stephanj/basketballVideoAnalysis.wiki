@@ -243,6 +243,10 @@ A possible approach could be accomplished as follows:
 
 <img width="807" alt="datacrunching" src="https://user-images.githubusercontent.com/179457/70849976-a3741980-1e85-11ea-8cf3-ce58567f6180.png">
 
+# Start recording games?
+
+* Make sure to read [How to record a Basketball game (on a budget)?](https://www.linkedin.com/pulse/how-record-basketball-game-budget-stephan-janssen)
+
 # Commercial solutions
 
 * [Second Spectrum](https://www.secondspectrum.com/index.html). See also this non technical [TED talk by Rajiv Mageswaran](https://www.ted.com/talks/rajiv_maheswaran_the_math_behind_basketball_s_wildest_moves).  
