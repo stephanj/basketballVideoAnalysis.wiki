@@ -271,6 +271,8 @@ A possible approach could be accomplished as follows:
 * [Detection Free Human Instance Segmentation using Pose2Seg and PyTorch](https://towardsdatascience.com/detection-free-human-instance-segmentation-using-pose2seg-and-pytorch-72f48dc4d23e
 )
 * [Pose2Seg project](https://github.com/erezposner/Pose2Seg)
+* [A 2019 Guide to Human Pose Estimation](https://heartbeat.fritz.ai/a-2019-guide-to-human-pose-estimation-c10b79b64b73)
+* [HAMR — 3D Hand Shape and Pose Estimation from a Single RGB Image](https://heartbeat.fritz.ai/hamr-3d-hand-shape-and-pose-estimation-from-a-single-rgb-image-225cba26ce2)
 
 # Homography References
 * [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [20]
