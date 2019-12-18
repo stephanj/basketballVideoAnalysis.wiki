@@ -266,6 +266,7 @@ A possible approach could be accomplished as follows:
 # Pose Machines
 * [Detection Free Human Instance Segmentation using Pose2Seg and PyTorch](https://towardsdatascience.com/detection-free-human-instance-segmentation-using-pose2seg-and-pytorch-72f48dc4d23e
 )
+* [Pose2Seg project](https://github.com/erezposner/Pose2Seg)
 
 # Homography References
 * [Object tracking using Homography – OpenCV 3.4 with python 3](https://pysource.com/2018/06/05/object-tracking-using-homography-opencv-3-4-with-python-3-tutorial-34/) [20]
