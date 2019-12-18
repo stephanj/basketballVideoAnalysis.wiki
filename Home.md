@@ -179,6 +179,9 @@ An example of tracking a large ball using OpenCV can be found [here](https://www
 A must read related document is [Sports Analytics With Computer Vision](http://openworks.wooster.edu/cgi/viewcontent.cgi?article=10456&context=independentstudy) [7].
 And another great article giving an overview on the available [human pose estimation solutions](https://heartbeat.fritz.ai/a-2019-guide-to-human-pose-estimation-c10b79b64b73).
 
+![download (1)](https://user-images.githubusercontent.com/179457/71117004-8ae16780-21d5-11ea-9560-2fa224b30ab2.png)
+
+
 ### Shot Detection
 
 Another very interesting machine learning model that we can use is the open source project on [basketball shot detection and analysis](https://github.com/browlm13/Basketball-Shot-Detection) shared by [Rembert Daems](https://www.linkedin.com/in/rembert-daems/) (Thanks for the info).  
