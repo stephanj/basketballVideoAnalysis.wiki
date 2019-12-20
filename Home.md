@@ -44,7 +44,7 @@ proceeded to perform erosion and dilation of the image in order to get rid of ar
 
 <img width="1302" alt="Court" src="https://user-images.githubusercontent.com/179457/70851421-323c6280-1e95-11ea-80b9-dde97f12cf1d.png">
 
-As you can see in the court images below, these are not NBA courts.  Many criss-cross lines define a basketball court which will make it very hard to auto detect.  
+As you can see in the court images below, these are not NBA courts.  Many criss cross lines define a basketball court which will make it very hard to auto detect.  
 
 <img width="548" alt="Courts" src="https://user-images.githubusercontent.com/179457/71198821-f0e0f400-2294-11ea-8253-3d6ff20fcbf9.png">
 
