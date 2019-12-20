@@ -222,11 +222,11 @@ cv2.imshow("Warped", img_out)
 cv2.waitKey(0)
 ```
 
-Source image of the basketball court from video
+Source image of the basketball court taken from video:
 
 ![3DCourtBasketball](https://user-images.githubusercontent.com/179457/71248810-18c76a80-231c-11ea-8d4b-bdbe0bf3f785.jpg)
 
-Destination image of a basketball court
+Destination image of a basketball court:
 
 ![2DCourtBasketball](https://user-images.githubusercontent.com/179457/71248804-1533e380-231c-11ea-94cf-13efb6d20a8f.jpg)
 
