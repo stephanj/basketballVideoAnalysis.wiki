@@ -1,1 +1,0 @@
-Place holder page for the Player Detection and Color Classification model
