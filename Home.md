@@ -60,7 +60,7 @@ Let's have a closer look at a few strategies.
 
 <img width="548" alt="Masking" src="https://user-images.githubusercontent.com/179457/71198482-29cc9900-2294-11ea-927b-277d6298a972.png">
 
-The Python code "court_detection1.py" is included in this project.
+The Python code ["court_detection1.py"](https://github.com/stephanj/basketballVideoAnalysis/blob/master/court-detection/court_detection1.py) is included in this project.
 
 Basketball court detection (with too many lines) will be very difficult to identify using above strategies.
 
