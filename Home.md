@@ -300,11 +300,11 @@ Over the past 7 years I've recorded my son's basketball games and these are avai
 
 <img width="1310" alt="YouTubeData" src="https://user-images.githubusercontent.com/179457/70849594-e8498180-1e80-11ea-9450-b59bfcc9fc9b.png">
 
-# Hardware
+# "AI" Hardware
 
 ![Jetson-Nano_3QTR-Front_Left_trimmed](https://user-images.githubusercontent.com/179457/71237275-6387b900-2301-11ea-93d7-157b5ac136d9.jpg)
 
-This JetPack nano board could be an interesting and in-expensive solution to train and deploy the Sports Analytisc AI software.
+This NVIDIA Jetson Nano board could be an interesting and in-expensive solution to train and deploy the Sports Analytics machine learning software.
 
 According to NVIDIA this is a small, powerful computer that let us run multiple neural networks in parallel for applications like "image classification, object detection, segmentation, and speech processing." 
 
