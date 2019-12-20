@@ -191,38 +191,48 @@ See also this scientific paper on [A Two-point Method for PTZ Camera Calibration
 
 ![A Two-point Method for PTZ Camera Calibration in Sports](https://user-images.githubusercontent.com/179457/70851334-1edcc780-1e94-11ea-8ede-1ec30cb5d861.jpg)
 
-A Python example on how to use the OpenCV Homography algorithm can be seen below.  This is based an [article by Satya Mallick](https://www.learnopencv.com/homography-examples-using-opencv-python-c/).
+A [Python demo](https://github.com/stephanj/basketballVideoAnalysis/blob/master/homography-mapping/demo.py) on how to use the OpenCV Homography algorithm can be seen below.  
 
-    #!/usr/bin/env python
-    
-        import cv2
-        import numpy as np
-    
-        if __name__ == '__main__' :
-    
-            # Read source image.
-        im_src = cv2.imread('book2.jpg')
-        # Four corners of the book in source image
-        pts_src = np.array([[141, 131], [480, 159], [493, 630],[64, 601]])
-    
-    
-        # Read destination image.
-        im_dst = cv2.imread('book1.jpg')
-        # Four corners of the book in destination image.
-        pts_dst = np.array([[318, 256],[534, 372],[316, 670],[73, 473]])
-    
-        # Calculate Homography
-        h, status = cv2.findHomography(pts_src, pts_dst)
-        
-        # Warp source image to destination based on homography
-        im_out = cv2.warpPerspective(im_src, h, (im_dst.shape[1],im_dst.shape[0]))
-        
-        # Display images
-        cv2.imshow("Source Image", im_src)
-        cv2.imshow("Destination Image", im_dst)
-        cv2.imshow("Warped Source Image", im_out)
-    
-        cv2.waitKey(0)
+```python
+import cv2
+import numpy as np
+
+# Read source image.
+img_src = cv2.imread('images/3DCourtBasketball.jpg')
+cv2.imshow("3D", img_src)
+cv2.waitKey(0)
+
+# Four corners of the 3D court in source image (start top-left corner and go anti-clock wise)
+pts_src = np.array([[125, 128], [70, 350], [622, 163],[391, 112]])
+
+# Read destination image.
+img_dst = cv2.imread('images/2DCourtBasketball.jpg')
+cv2.imshow("2D", img_src)
+cv2.waitKey(0)
+
+# Four corners of the court in destination image (start top-left corner and go anti-clock wise)
+pts_dst = np.array([[8, 7],[8, 355],[631, 355],[631, 7]])
+
+# Calculate Homography
+h, status = cv2.findHomography(pts_src, pts_dst)
+  
+# Warp source image to destination based on homography
+img_out = cv2.warpPerspective(img_src, h, (img_dst.shape[1], img_dst.shape[0]))
+cv2.imshow("Warped", img_out)
+cv2.waitKey(0)
+```
+
+Source image of the basketball court from video
+
+![3DCourtBasketball](https://user-images.githubusercontent.com/179457/71248810-18c76a80-231c-11ea-8d4b-bdbe0bf3f785.jpg)
+
+Destination image of a basketball court
+
+![2DCourtBasketball](https://user-images.githubusercontent.com/179457/71248804-1533e380-231c-11ea-94cf-13efb6d20a8f.jpg)
+
+Warped source image to destination image based on homography
+
+![result](https://user-images.githubusercontent.com/179457/71248814-1b29c480-231c-11ea-8c94-8c022dfd4d9c.png)
 
 ## More Advanced Machine Learning Models
 
