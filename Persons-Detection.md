@@ -1,1 +1,0 @@
-Place holder page for the persons detection model.
