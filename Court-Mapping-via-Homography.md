@@ -1,1 +1,0 @@
-Place holder for the court mapping via homography.
