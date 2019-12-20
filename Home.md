@@ -49,7 +49,7 @@ As you can see in the court images below, these are not NBA courts.  Many criss 
 
 Let's have a closer look at a few strategies.  
 
-## Court Detection v1 
+### Court Detection v1 
 
 * Converting the image to HSV
 * Isolating pixels within a given hue range
@@ -63,12 +63,12 @@ The Python code ["court_detection1.py"](https://github.com/stephanj/basketballVi
 
 Basketball court detection (with too many lines) will be very difficult to identify using above strategies.
 
-## Court Detection using binary segmentation using autoencorders v2
+### Court Detection using binary segmentation using autoencorders v2
 An autoencoder for sports field segmentation will be required as explained in the [Classification of Actions](https://www.researchgate.net/publication/330534530_Classificazione_di_Azioni_Cestistiche_mediante_Tecniche_di_Deep_Learning)  by Simone Francia (see section 3.2.2 : Autoencoder model of the basketball court)
 
 <img width="853" alt="court" src="https://user-images.githubusercontent.com/179457/71194460-3b11a780-228c-11ea-8463-4dc84c2b4e5a.png">
 
-### Field Segmentation Datasets
+#### Field Segmentation Datasets
 
 In order for training to work, a 100,000-frame dataset of basketball courts is required.
 To do this, about 1000 frames needs to be extracted from each game which is then used for the creation of the data set. 
@@ -108,7 +108,7 @@ This polygon, annotated by manually, is interpreted as a field (basketball court
 
 <img width="555" alt="BlackWhiteCourt" src="https://user-images.githubusercontent.com/179457/71196872-a8bfd280-2290-11ea-97f5-f6fc4beedea6.png">
 
-### Data Augmentation for the Dataset Field
+#### Data Augmentation for the Dataset Field
 
 > The annotation of the field has been carried out for one frame every second, and being the videos of 25 fps, it is equivalent to annotating a frame every 25. The annotation of 1000 frames is not sufficient to create a robust auto-coder model; for this reason, some Data Augmentation solutions have been adopted in order to provide the autoencoder model with a sufficient number of examples for training.
 
@@ -116,8 +116,7 @@ Every court image can also be rotated with an angle ranging from -15 and 15. Fro
 
 <img width="566" alt="rotated" src="https://user-images.githubusercontent.com/179457/71199270-e3783980-2295-11ea-92f6-552c7277afea.png">
 
-
-## [Persons Detection](https://github.com/stephanj/basketballVideoAnalysis/wiki/Persons-Detection)
+## Persons Detection
 
 Object detection locates the presence of an object in an image and draws a bounding box around that object, in our case this would be a person.  
 
@@ -142,7 +141,7 @@ Mask R-CCN allows us to segment the foreground object from the background as sho
 
 [<img width="2025" alt="defence" src="https://user-images.githubusercontent.com/179457/70865878-af81d900-1f62-11ea-85d1-44db19a0f7f3.jpg">](https://www.youtube.com/watch?v=yEqGTSd5DQU)
 
-## [Player Detection and Color Classification](https://github.com/stephanj/basketballVideoAnalysis/wiki/Player-Detection-and-Color-Classification)
+## Player Detection and Color Classification
 
 <img width="969" alt="PlayerDetection" src="https://user-images.githubusercontent.com/179457/70851455-ac6ce700-1e95-11ea-9023-cac328f030e6.png">
 
@@ -159,10 +158,9 @@ The [Mask R-CNN application](https://github.com/stephanj/basketballVideoAnalysis
 
 See also [Player Tracking and Analysis of Basketball Plays](https://web.stanford.edu/class/ee368/Project_Spring_1415/Reports/Cheshire_Halasz_Perin.pdf).
 
-## [Players Tracking](https://github.com/stephanj/basketballVideoAnalysis/wiki/Players-Tracking)
+## Players Tracking
 
 ![download (5)](https://user-images.githubusercontent.com/179457/71120901-9afd4500-21dd-11ea-9013-380a94d27f70.png)
-
 
 Excerpt from [Learning to Track and Identify Players from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4].
 
@@ -179,7 +177,7 @@ Alpha Pose is the “first real-time multi-person system to jointly detect human
 
 Once we can identify a body pose the direction can be calculated and these can be mapped onto a 2D playing plane/field/court as shown above.
 
-## [Court Mapping via Homography](https://github.com/stephanj/basketballVideoAnalysis/wiki/Court-Mapping-via-Homography)
+## Court Mapping via Homography
 
 How can we map a player in a video onto a 2D court?
 
@@ -255,7 +253,6 @@ And another great article giving an overview on the available [human pose estima
 
 ![download (1)](https://user-images.githubusercontent.com/179457/71117004-8ae16780-21d5-11ea-9560-2fa224b30ab2.png)
 
-
 ### Shot Detection
 
 Another very interesting machine learning model that we can use is the open source project on [basketball shot detection and analysis](https://github.com/browlm13/Basketball-Shot-Detection) shared by [Rembert Daems](https://www.linkedin.com/in/rembert-daems/) (Thanks for the info).  
@@ -302,6 +299,16 @@ https://www.geeksforgeeks.org/stacking-in-machine-learning/
 Over the past 7 years I've recorded my son's basketball games and these are available on [YouTube](https://www.youtube.com/channel/UCXKvUa3P3C_FmboKzNSs3cg/videos).  We have thousands of hours of training data which we can use to test and train our machine learning models!
 
 <img width="1310" alt="YouTubeData" src="https://user-images.githubusercontent.com/179457/70849594-e8498180-1e80-11ea-9450-b59bfcc9fc9b.png">
+
+# Hardware
+
+![Jetson-Nano_3QTR-Front_Left_trimmed](https://user-images.githubusercontent.com/179457/71237275-6387b900-2301-11ea-93d7-157b5ac136d9.jpg)
+
+This JetPack nano board could be an interesting and in-expensive solution to train and deploy the Sports Analytisc AI software.
+
+According to NVIDIA this is a small, powerful computer that let us run multiple neural networks in parallel for applications like "image classification, object detection, segmentation, and speech processing." 
+
+[More info here](https://developer.nvidia.com/embedded/jetson-nano-developer-kit)
 
 # Architecture
 
