@@ -104,7 +104,7 @@ for box in pred_boxes:
     if Point(player_pos).within(court):
       cv2.circle(im, player_pos, radius, color, thickness, lineType=8, shift=0)
 
-    i = i + 1
+    i += 1
 ```
 
 Great, we now have marked 8 players on the basketball court and two which are hidden in the back 🏀💪🏻
