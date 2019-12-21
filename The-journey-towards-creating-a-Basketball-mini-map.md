@@ -147,7 +147,8 @@ The output image (img_out) shows the player dots within a 2D view of the court!!
 
 The basketball mini-map solution is almost there.
 
-What is still missing?
+# What is still missing?
+
 We still need to identify the players per team which can be achieved using colour detection, that's not too difficult.
 
 >By having the dimensions of the court, we are able to find a 3x3 homography matrix that is computed using an affine transform. Each player’s position is then multiplied by the homography matrix that projects them into the model court.
