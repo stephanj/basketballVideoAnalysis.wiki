@@ -29,7 +29,8 @@ Based on the [Player Tracking and Analysis of Basketball Plays](https://web.stan
 
 1) Court Detection - find lines of the court ✅
 2) Person Detection - detect individuals ✅
-3) Player Detection ✅ and Color Classification - players detection standing on the court and separate these individuals into two teams
+3a) Player Detection ✅ - players detection standing on the court 
+3b) Player Team Colour Classification - classify players per team
 4) Player Tracking - Keep positions information frame by frame
 5) Mapping via Homography - translate onto a court
 
