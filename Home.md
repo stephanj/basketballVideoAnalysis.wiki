@@ -224,20 +224,10 @@ h, status = cv2.findHomography(pts_src, pts_dst)
 # Warp source image to destination based on homography
 img_out = cv2.warpPerspective(img_src, h, (img_dst.shape[1], img_dst.shape[0]))
 cv2.imshow("Warped", img_out)
-cv2.waitKey(0)
 ```
+First demo version has been made available and can be seen on [YouTube](https://www.youtube.com/watch?v=tpavRDeDlTI).  Full source code available in [Tutorial](https://github.com/stephanj/basketballVideoAnalysis/tree/master/mini-map-tutorial).
 
-Source image of the basketball court taken from video:
-
-![3DCourtBasketball](https://user-images.githubusercontent.com/179457/71248810-18c76a80-231c-11ea-8d4b-bdbe0bf3f785.jpg)
-
-Destination image of a basketball court:
-
-![2DCourtBasketball](https://user-images.githubusercontent.com/179457/71248804-1533e380-231c-11ea-94cf-13efb6d20a8f.jpg)
-
-Warped source image to destination image based on homography
-
-![result](https://user-images.githubusercontent.com/179457/71248814-1b29c480-231c-11ea-8c94-8c022dfd4d9c.png)
+![MiniMap](https://user-images.githubusercontent.com/179457/71532054-eb695680-28f1-11ea-8b73-9c8967b81371.jpg)
 
 ## More Advanced Machine Learning Models
 
