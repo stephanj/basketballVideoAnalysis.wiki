@@ -149,7 +149,7 @@ The basketball mini-map solution is almost here.
 
 ## Mask strategy
 
-One approach to get the player coordinates on the transformed basketball court is via a colour mask.  
+One approach to get the player coordinates on the transformed basketball court image is via a colour mask.  
 
 ```python
 lower_range = np.array([255,0,0])                         # Set the Lower range value of blue in BGR
@@ -163,7 +163,7 @@ cv2_imshow(mask)
 
 ![mask](https://user-images.githubusercontent.com/179457/71524874-acc2a480-28cf-11ea-9ba7-b23797b21232.png)
 
-Now we can find retrieve the coordinates of the "non zero" pixels in the mask and use these coordinates to draw a circle on the 2D basketball court image.
+Now we can retrieve the coordinates of the "non zero" pixels in the mask and use these coordinates to draw a circle on the 2D basketball court image.
 
 ```python
 #get all non zero values
