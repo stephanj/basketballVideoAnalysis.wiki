@@ -270,8 +270,7 @@ Another very interesting machine learning model that we can use is the open sour
 
 [Simone Francia](https://www.linkedin.com/in/simone-francia-365aa910a/) developed a [basketball action recognition dataset](https://github.com/simonefrancia/SpaceJam) as shown in the video below.   
 
-The dataset uses [Numerical Binary Python files](https://towardsdatascience.com/why-you-should-start-using-npy-file-more-often-df2a13cc0161) (.NPY) but for the moment I have no idea how to use them, suggestions are welcome.
-I've contacted Simone to get more details but no response yet.
+This is based on a CNN classification but in his thesis the conclusion suggested that using an RNN with LSTM (probably in combination with human pose detection) would produce a much better result.  
 
 [<img width="2025" alt="defence" src="https://user-images.githubusercontent.com/179457/70864235-8eb08800-1f50-11ea-9ddc-7195557748bb.png">](https://www.youtube.com/watch?v=PEziTgHx4cA)
 
