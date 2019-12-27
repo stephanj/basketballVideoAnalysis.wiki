@@ -145,15 +145,54 @@ The output image (img_out) shows the player dots within a 2D view of the court!!
 
 ![transformed](https://user-images.githubusercontent.com/179457/71309833-01b47580-240d-11ea-801c-2670906113f5.png)
 
-The basketball mini-map solution is almost there.
+The basketball mini-map solution is almost here.  
+
+## Mask strategy
+
+One approach to get the player coordinates on the transformed basketball court is via a colour mask.  
+
+```python
+lower_range = np.array([255,0,0])                         # Set the Lower range value of blue in BGR
+upper_range = np.array([255,155,155])                     # Set the Upper range value of blue in BGR
+mask = cv2.inRange(img_out, lower_range, upper_range)     # Create a mask with range
+result = cv2.bitwise_and(img_out, img_out, mask = mask)   # Performing bitwise and operation with mask in img variable                            
+
+mask = cv2.inRange(result, lower_range, upper_range)  
+cv2_imshow(mask)      
+```
+
+![mask](https://user-images.githubusercontent.com/179457/71524874-acc2a480-28cf-11ea-9ba7-b23797b21232.png)
+
+Now we can find retrieve the coordinates of the "non zero" pixels in the mask and use these coordinates to draw a circle on the 2D basketball court image.
+
+```python
+#get all non zero values
+coord = cv2.findNonZero(mask)
+
+# Radius of circle 
+radius = 3
+   
+# Blue color in BGR 
+color = (255, 0, 0) 
+
+# Line thickness of 2 px 
+thickness = 2
+
+court_img = cv2.imread('./court.jpg')
+for pos in coord:
+  center_coordinates = (pos[0][0], pos[0][1])
+  cv2.circle(court_img, center_coordinates, radius, color, thickness) 
+
+cv2_imshow(court_img)
+```
+
+Great, a (draft) workable solution has arrived :)
+
+![Mini map](https://user-images.githubusercontent.com/179457/71524812-76852500-28cf-11ea-905a-ebe79979558c.png)
 
 # What is still missing?
 
 We still need to identify the players per team which can be achieved using colour detection, that's not too difficult.
-
->By having the dimensions of the court, we are able to find a 3x3 homography matrix that is computed using an affine transform. Each player’s position is then multiplied by the homography matrix that projects them into the model court.
-
-What I currently don't know is how to transform the players positions (tensor pred_boxes) using "an affine transform" to map them onto the 2D mini map.
 
 I did create a [full tutorial](https://github.com/stephanj/basketballVideoAnalysis/tree/master/mini-map-tutorial) which will take you step-by-step through the above journey.
 
