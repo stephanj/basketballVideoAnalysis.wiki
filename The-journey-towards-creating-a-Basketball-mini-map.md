@@ -186,13 +186,25 @@ for pos in coord:
 cv2_imshow(court_img)
 ```
 
+### Update (29 Dec 2019)
+By studying the player trail tracking visualisation I ran into this [ball tracking example](https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/). That demo uses the OpenCV findContours method to retrieve the coordinates of the masked ball. So instead of using cv2.findNonZero(mask) which returns all the non zero pixels in the mask, I can now retrieve just 8 coordinates of the players within the mask using the following code:
+
+```python
+cnts = cv2.findContours(mask.copy(), 
+                        cv2.RETR_EXTERNAL, 
+                        cv2.CHAIN_APPROX_SIMPLE)
+cnts = imutils.grab_contours(cnts)
+````
+
 Great, a (draft) workable solution has arrived :)
 
 ![Mini map](https://user-images.githubusercontent.com/179457/71524812-76852500-28cf-11ea-905a-ebe79979558c.png)
 
 # What is still missing?
 
-We still need to identify the players per team which can be achieved using colour detection, that's not too difficult.
+We still need to identify the players per team which can be achieved using colour detection.
+
+If we can identify each individual player we could also do player tracking on the mini map.
 
 I did create a [full tutorial](https://github.com/stephanj/basketballVideoAnalysis/tree/master/mini-map-tutorial) which will take you step-by-step through the above journey.
 
