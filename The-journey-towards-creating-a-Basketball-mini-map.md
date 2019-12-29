@@ -58,7 +58,7 @@ pts_src = np.array([
     [186, 168],     # top left corner
     [3, 201]        # left bottom - top corner
     ])   
-````
+```
 
 Drawing this polygon onto the image allowed me to debug my court coordinates and adjust them when needed.
 
