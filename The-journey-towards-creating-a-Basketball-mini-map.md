@@ -198,7 +198,9 @@ cnts = imutils.grab_contours(cnts)
 
 Great, a (draft) workable solution has arrived :)
 
-![Mini map](https://user-images.githubusercontent.com/179457/71524812-76852500-28cf-11ea-905a-ebe79979558c.png)
+<img width="1889" alt="Basketball" src="https://user-images.githubusercontent.com/179457/71556013-1f986080-2a33-11ea-957c-31758c958104.png">
+
+See also video example output on [YouTube](https://www.youtube.com/watch?v=tpavRDeDlTI).
 
 # What is still missing?
 
