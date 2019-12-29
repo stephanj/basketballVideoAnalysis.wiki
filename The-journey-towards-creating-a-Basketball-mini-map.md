@@ -194,7 +194,7 @@ cnts = cv2.findContours(mask.copy(),
                         cv2.RETR_EXTERNAL, 
                         cv2.CHAIN_APPROX_SIMPLE)
 cnts = imutils.grab_contours(cnts)
-````
+```
 
 Great, a (draft) workable solution has arrived :)
 
