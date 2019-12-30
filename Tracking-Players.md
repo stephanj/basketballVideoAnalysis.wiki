@@ -92,11 +92,11 @@ The scientific paper can be downloaded [here](https://arxiv.org/pdf/1912.02323.p
 
 One idea is to change the angle of the stationary camera(s) so you get a birds-eye view hopefully limiting the number of occlusions that can happen.
 
-The ideal setup would be a top-down stationary camera above the middle of the court. The IP enabled camera should need a super wide angle lens.  Similar to the European APIDIS basketball project where the Université catholique de Louvain were involved.
+The ideal setup would be a top-down stationary camera above the middle of the court. The IP enabled camera should need a super wide angle lens.  Similar to the [European APIDIS](https://sites.uclouvain.be/ispgroup/Softwares/APIDIS) basketball project where the Université catholique de Louvain were involved.
 
 ![MegaVideo_xl](https://user-images.githubusercontent.com/179457/71574513-4c0eb400-2ae9-11ea-8c67-823cb533a875.jpg)
 
-The APIDIS project used seven 2 megapixel colour IP cameras (Arecont Vision AV2100) recording at 22 fps with timestamp for each frame at 1600x1200 pixels.
+The APIDIS project used seven 2 megapixel colour IP cameras ([Arecont Vision AV2100](https://sales.arecontvision.com/product/MegaVideo+Series/AV2100)) recording at 22 fps with timestamp for each frame at 1600x1200 pixels.
 
 And (as shown below) an additional two cameras, each recording a side of the basketball court.
 
