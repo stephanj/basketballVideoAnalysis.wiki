@@ -165,6 +165,8 @@ See also [Player Tracking and Analysis of Basketball Plays](https://web.stanford
 
 ## Players Tracking
 
+See also [related article](https://github.com/stephanj/basketballVideoAnalysis/wiki/Tracking-Players) where 3 different solutions are evaluated.  In short, occlusion is still spoiling the fun.
+
 ![download (5)](https://user-images.githubusercontent.com/179457/71120901-9afd4500-21dd-11ea-9013-380a94d27f70.png)
 
 Excerpt from [Learning to Track and Identify Players from Broadcast Sports Videos](https://www.cs.ubc.ca/~murphyk/Papers/weilwun-pami12.pdf) [4].
