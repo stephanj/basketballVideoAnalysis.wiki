@@ -340,7 +340,7 @@ A possible approach could be accomplished as follows:
 
 * [Second Spectrum](https://www.secondspectrum.com/index.html). See also this non technical [TED talk by Rajiv Mageswaran](https://www.ted.com/talks/rajiv_maheswaran_the_math_behind_basketball_s_wildest_moves).  
 * [PlaySight](https://playsight.com/) has an AI solution to analyse sport games.
-* [Ice hockey by Ice Berg Sports(https://www.icebergsports.com/)
+* [Ice hockey by Ice Berg Sports](https://www.icebergsports.com/)
 * Any others?
 
 # ML Sporting references
